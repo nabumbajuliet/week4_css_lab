@@ -1,0 +1,91 @@
+ <!DOCTYPE html>
+ <html>
+ <head>
+  <title>CSS Lab Exercise</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Internal CSS will go here -->
+  <style>
+    h1 {
+      color: darkblue;
+      text-align: center;
+    }
+     p {
+  color: green;
+  font-family: Arial, sans-serif;
+ }
+ h2 {
+  color: darkred;
+  text-decoration: underline;
+ }
+ li {
+  color: navy;
+  font-size: 16px;
+}
+nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            background-color: #333;
+            overflow: hidden;
+        }
+        
+        nav li {
+            float: left;
+        }
+        
+        nav li a {
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+         nav li a:hover {
+            background-color: #111;
+            color: yellow;
+        }
+        
+        a:hover {
+            color: red;
+            text-decoration: underline;
+        }
+        body {
+            background-color: lightbluel;
+        }
+        
+  </style>
+  <link rel="stylesheet" href="styles.css">
+ </head>
+ <body>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+  <h1>Welcome to CSS Lab</h1>
+  <p>This is a simple paragraph styled with CSS.</p>
+  <button>Click Me</button>
+  <p>Another paragraph for testing CSS styling.</p>
+  <p style="color: red; font-size: 18px">This paragraph uses inline CSS.</p>
+  <h2 style="background-color: yellow; padding: 10px;">This heading has inline background color.</h2>
+   <button style="background-color: green; color: white;">Styled Button</button>
+   <h3>CSS Selector Example</h3>
+    <p id="special">This paragraph has an ID selector.</p>
+ <p class="highlight">This paragraph uses a class selector.</p>
+ <div>
+  <p>This paragraph is inside a div and uses descendant selector.</p>
+ </div>
+ <div class="box">Styled Box</div>
+ <ul>
+    <li>List item 1</li>
+    <li>List item 2</li>
+    <li>List item 3</li>
+ </ul>
+    <p><a href="#">This link changes on hover</a></p>
+    <p><a href="#">Another link with hover effects</a></p>
+ 
+ </body>
+ </html>
